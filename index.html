@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Бог как Личность и дар иных языков — Конспект проповеди от 6.11</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            background: #f8f5f0;
+            color: #2c1810;
+            line-height: 1.8;
+        }
+
+        /* Header */
+        .header {
+            background: linear-gradient(135deg, #1a0a2e 0%, #2d1b69 50%, #1a0a2e 100%);
+            color: #f0e6d3;
+            text-align: center;
+            padding: 60px 20px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .header::before {
+            content: '✝';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            font-size: 300px;
+            opacity: 0.05;
+            color: #ffd700;
+        }
+
+        .header h1 {
+            font-size: 2.4em;
+            margin-bottom: 12px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+            position: relative;
+        }
+
+        .header .subtitle {
+            font-size: 1.3em;
+            color: #ffd700;
+            font-style: italic;
+            position: relative;
+        }
+
+        .header .verse {
+            margin-top: 20px;
+            font-size: 1.1em;
+            color: #e0d5c5;
+            max-width: 750px;
+            margin-left: auto;
+            margin-right: auto;
+            position: relative;
+        }
+
+        /* Navigation */
+        .nav {
+            background: #2d1b69;
+            padding: 14px 20px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+        }
+
+        .nav a {
+            color: #f0e6d3;
+            text-decoration: none;
+            margin: 0 12px;
+            font-size: 0.95em;
+            transition: color 0.3s;
+        }
+
+        .nav a:hover {
+            color: #ffd700;
+        }
+
+        /* Main Content */
+        .container {
+            max-width: 920px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        /* Sections */
+        .section {
+            background: #ffffff;
+            border-radius: 15px;
+            padding: 40px;
+            margin-bottom: 35px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            border-left: 5px solid #2d1b69;
+        }
+
+        .section h2 {
+            color: #2d1b69;
+            font-size: 1.75em;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #ffd700;
+        }
+
+        .section h3 {
+            color: #4a2c8a;
+            font-size: 1.35em;
+            margin: 25px 0 12px 0;
+        }
+
+        .section p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        /* Bible Quote */
+        .bible-quote {
+            background: linear-gradient(135deg, #fff9e6 0%, #fff3cc 100%);
+            border-left: 4px solid #ffd700;
+            padding: 18px 24px;
+            margin: 22px 0;
+            border-radius: 0 10px 10px 0;
+            font-style: italic;
+        }
+
+        .bible-quote .reference {
+            display: block;
+            text-align: right;
+            margin-top: 8px;
+            font-weight: bold;
+            color: #2d1b69;
+            font-style: normal;
+        }
+
+        /* Concept Card */
+        .concept-card {
+            background: linear-gradient(135deg, #f0e6ff 0%, #e6d9ff 100%);
+            border-radius: 12px;
+            padding: 24px;
+            margin: 20px 0;
+            border: 1px solid #d4c4f0;
+        }
+
+        .concept-card h4 {
+            color: #2d1b69;
+            font-size: 1.2em;
+            margin-bottom: 8px;
+        }
+
+        .concept-card .symbol {
+            font-size: 1.9em;
+            float: left;
+            margin-right: 15px;
+            margin-top: -4px;
+        }
+
+        /* Highlight */
+        .highlight {
+            background: #fff9e6;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+
+        /* Lists */
+        .styled-list {
+            list-style: none;
+            padding: 0;
+            margin: 15px 0;
+        }
+
+        .styled-list li {
+            padding: 12px 16px;
+            margin: 10px 0;
+            background: #f8f5f0;
+            border-radius: 8px;
+            border-left: 3px solid #ffd700;
+        }
+
+        .styled-list li::before {
+            content: '✦ ';
+            color: #d4af37;
+            font-weight: bold;
+        }
+
+        /* Two Column Comparison */
+        .two-column {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin: 20px 0;
+        }
+
+        .column-box {
+            background: #f8f5f0;
+            padding: 22px;
+            border-radius: 10px;
+            border-top: 4px solid #2d1b69;
+        }
+
+        .column-box.accent {
+            border-top-color: #d4af37;
+            background: #fffdf5;
+        }
+
+        .column-box h4 {
+            color: #2d1b69;
+            margin-bottom: 10px;
+            font-size: 1.15em;
+        }
+
+        /* Three Column Trinity */
+        .three-column {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 16px;
+            margin: 20px 0;
+        }
+
+        .trinity-box {
+            background: #f8f5f0;
+            padding: 20px;
+            border-radius: 10px;
+            border-bottom: 4px solid #2d1b69;
+            text-align: center;
+        }
+
+        .trinity-box h4 {
+            color: #2d1b69;
+            margin-bottom: 8px;
+            font-size: 1.15em;
+        }
+
+        /* Testimony / Practical Note */
+        .testimony {
+            background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 100%);
+            border-radius: 12px;
+            padding: 24px;
+            margin: 20px 0;
+            border: 1px solid #a5d6a7;
+        }
+
+        .testimony h4 {
+            color: #2e7d32;
+            margin-bottom: 8px;
+            font-size: 1.15em;
+        }
+
+        /* Prayer Callout */
+        .prayer-box {
+            background: linear-gradient(135deg, #2d1b69 0%, #1a0a2e 100%);
+            color: #f0e6d3;
+            border-radius: 14px;
+            padding: 30px;
+            margin: 25px 0;
+            border: 1px solid #ffd700;
+        }
+
+        .prayer-box h3 {
+            color: #ffd700;
+            margin-top: 0;
+            margin-bottom: 14px;
+        }
+
+        .prayer-box p {
+            color: #f0e6d3;
+        }
+
+        /* Footer */
+        .footer {
+            background: linear-gradient(135deg, #1a0a2e 0%, #2d1b69 100%);
+            color: #f0e6d3;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .footer .cross {
+            font-size: 2.8em;
+            color: #ffd700;
+            margin-bottom: 12px;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 1.75em;
+            }
+
+            .section {
+                padding: 24px 18px;
+            }
+
+            .two-column, .three-column {
+                grid-template-columns: 1fr;
+            }
+
+            .nav a {
+                display: inline-block;
+                margin: 6px 8px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <div class="header">
+        <h1>✝ Бог как Личность и дар иных языков</h1>
+        <div class="subtitle">Структурированный конспект проповеди от 6.11 (Исход 3–4; 1 Кор. 14; Иоанна 3)</div>
+        <div class="verse">
+            «Ибо кто говорит на незнакомом языке, тот говорит не людям, а Богу, потому что никто не понимает его, он тайны говорит духом»
+            <br>— 1 Коринфянам 14:2
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <div class="nav">
+        <a href="#moses">1. Встреча у горящего куста</a>
+        <a href="#personality">2. Личность vs Функционал</a>
+        <a href="#commandments">3. Заповеди и смирение</a>
+        <a href="#discernment">4. Водительство и различение</a>
+        <a href="#tongues">5. Дар иных языков</a>
+        <a href="#rebirth">6. Рождение свыше</a>
+        <a href="#practice">7. Выводы и молитва</a>
+    </div>
+
+    <!-- Main Content -->
+    <div class="container">
+
+        <!-- Section 1: Moses -->
+        <div class="section" id="moses">
+            <h2>🔥 1. Встреча Моисея с Живым Богом (Исход 3–4)</h2>
+
+            <p>В начале собрания церковь обратилась к 3-й и 4-й главам книги Исход — моменту, когда Моисей пас стадо тестя Иофора у горы Хорив и увидел терновый куст, горящий огнём, но не сгорающий.</p>
+
+            <div class="bible-quote">
+                «Бог сказал Моисею: Я есмь Сущий. И сказал: так скажи сынам Израилевым: Сущий [Иегова] послал меня к вам»
+                <span class="reference">— Исход 3:14</span>
+            </div>
+
+            <h3>Божья рука на всём пути Моисея</h3>
+            <ul class="styled-list">
+                <li><strong>Сверхъестественная защита в младенчестве:</strong> когда по указу фараона еврейских младенцев топили в Ниле, мать положила Моисея в просмоленную корзину. Только Божья рука направила течение к заводи дочери фараона и уберегла ребёнка от гибели.</li>
+                <li><strong>Сохранение призвания:</strong> вскормленный родной матерью и воспитанный при дворе фараона, Моисей впитал знание о своём народе, а после бегства в пустыню попал в дом мадиамского священника Иофора, поклонявшегося истинному Богу.</li>
+                <li><strong>Оснащение для миссии:</strong> когда у горящего куста Моисей усомнился в себе («кто я?», «они не поверят», «я косноязычен»), Бог дал ему конкретные знамения — жезл, превращающийся в змея, исцеление руки от проказы, превращение воды в кровь — и послал в помощь брата Аарона.</li>
+            </ul>
+
+            <div class="concept-card">
+                <span class="symbol">💬</span>
+                <h4>Главное событие у горящего куста</h4>
+                <p>Бог спустился не просто для того, чтобы дать инструкции или продемонстрировать силу, а чтобы <span class="highlight">явить Себя как Личность («Я есмь Сущий»)</span> и вступить с человеком в живой, открытый диалог — без заученных фраз и религиозных шаблонов.</p>
+            </div>
+        </div>
+
+        <!-- Section 2: Personality vs Functional -->
+        <div class="section" id="personality">
+            <h2>❤️ 2. Личность Бога против «функционала»</h2>
+
+            <p>В отношениях с Богом есть две грани: <strong>Его Личность</strong> и <strong>Его функционал</strong> (ответы на нужды, исцеления, помощь в делах). Проблема верующих в том, что мы часто относимся к Богу потребительски — бежим к Нему только со списком просьб («Господи, дай!»), превращая живого Творца в волшебника или слугу.</p>
+
+            <div class="two-column">
+                <div class="column-box">
+                    <h4>⚙️ Отношение через «функционал»</h4>
+                    <p>Потребительский взгляд: на первом месте стоит собственное «я» и список проблем. Молитва сводится к механическому повторению выученных слов («Отче наш» на автопилоте) или просьбам решить земные задачи без желания узнать Самого Бога.</p>
+                </div>
+                <div class="column-box accent">
+                    <h4>👑 Отношение как с Личностью</h4>
+                    <p>На первом месте — Сам Бог. Это открытое сердце, доверительный диалог, восхищение Им, как любящим Отцом. Просьбы уходят на второй план, потому что в Его присутствии и соединении с Ним уже изливается благодать и восстановление.</p>
+                </div>
+            </div>
+
+            <h3>«Наполняющий всё во всём»</h3>
+            <p>Имя <strong>Сущий</strong> означает бесконечного Бога, Который наполняет Собою всю Вселенную — от мельчайших химических связей до общей молитвы верующих, находящихся на расстоянии друг от друга. Когда церковь молится в единстве (даже находясь в разных городах или подключаясь онлайн к причастию), в духовном мире формируется единый поток света и Божьего присутствия.</p>
+        </div>
+
+        <!-- Section 3: Commandments and Trinity -->
+        <div class="section" id="commandments">
+            <h2>📜 3. Заповеди, смирение и образы Троицы</h2>
+
+            <p>Разбирая Десять заповедей, проповедник выделяет два уровня Божьего закона:</p>
+
+            <ul class="styled-list">
+                <li><strong>Первые три заповеди — живое богопоклонение:</strong> не иметь других богов, не творить кумиров и почитать имя Господне. Они описывают личные, живые отношения любви между человеком и Богом.</li>
+                <li><strong>Остальные семь заповедей — поведенческие рамки:</strong> запреты («не убивай», «не кради», «не желай»), которые Христос объединил в правило: <em>«Не делай другому того, чего не хочешь себе»</em>.</li>
+                <li><strong>Отвержение себя и смирение в быту:</strong> даже в мелочах (когда раздражает чья-то привычка за столом) христианин призван проявить любовь и терпение, ставя себя на место ближнего. Упрямство и непослушание в мелочах опасны: даже Моисей, ударив по скале жезлом вместо того, чтобы сказать ей слово, как велел Бог, лишился входа в Землю Обетованную.</li>
+            </ul>
+
+            <h3>Три духовных принципа в образе Троицы</h3>
+            <div class="three-column">
+                <div class="trinity-box">
+                    <h4>Бог Отец</h4>
+                    <p><strong>Приоритет.</strong> Всё первое и лучшее (первые минуты утра, первые плоды труда и благословений) отдаётся Господу — в том числе через служение ближним.</p>
+                </div>
+                <div class="trinity-box">
+                    <h4>Бог Сын</h4>
+                    <p><strong>Благочестие и отвержение себя.</strong> Готовность смирить своё «я» ради исполнения Божьей воли и любви к людям, по примеру Иисуса Христа.</p>
+                </div>
+                <div class="trinity-box">
+                    <h4>Дух Святой</h4>
+                    <p><strong>Водительство.</strong> Чувствительность к голосу Божьему, различение духовных сигналов и жизнь в потоке благодати.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section 4: Discernment -->
+        <div class="section" id="discernment">
+            <h2>🧭 4. Диалог с Богом и духовное различение</h2>
+
+            <p>Бог разговаривает с теми, кто ищет Его лица, не только в момент специальной молитвы, но и через жизненные обстоятельства, сны, внутренние предупреждения и диалог (в том числе через ведение молитвенного дневника, где верующий записывает вопросы Богу и получает ответы).</p>
+
+            <div class="testimony">
+                <h4>Пример духовного различения из жизни общины</h4>
+                <p>Перед обсуждением возможного присоединения к внешнему женскому служению Бог заранее предупредил служителей через сны и знаковые события о риске того, что духовными дарами могут воспользоваться в плотских, механических целях («функционал» без чистоты мотива). Это помогло не торопиться с решением, а сначала помолиться, познакомиться с людьми и проверить плоды их сердца.</p>
+            </div>
+        </div>
+
+        <!-- Section 5: Gift of Tongues -->
+        <div class="section" id="tongues">
+            <h2>🕊️ 5. Дар иных языков — ключ к личному общению (1 Кор. 14)</h2>
+
+            <p>В Новом Завете для построения личных отношений с Богом верующим дано особое духовное оснащение — <strong>молитва на иных языках</strong>. Разбирая 14-ю главу 1-го Послания к Коринфянам, проповедник выделяет главные принципы этого дара:</p>
+
+            <ul class="styled-list">
+                <li><strong>Разговор напрямую с Богом (1 Кор. 14:2):</strong> говорящий на незнакомом языке обращается не к людям, а лично к Богу, и духом говорит Ему тайны, которые понимает только Сам Господь.</li>
+                <li><strong>Назидание самого себя (1 Кор. 14:4):</strong> пророчество назидает церковь, а молитва на иных языках укрепляет, очищает и строит изнутри самого верующего. Это незаменимо утром, когда ум ещё сонный или перегружен заботами.</li>
+                <li><strong>Молитва о даре истолкования (1 Кор. 14:13–15):</strong> чтобы плод получал не только дух, но и разум, нужно просить у Бога истолкования своих молитв — через приходящее понимание, образы или видения.</li>
+                <li><strong>«Стану петь духом, стану петь и умом»:</strong> когда человек пребывает в молитве и хвале на иных языках, Святой Дух обновляет разум, возвращает забытые слова хвалы и совершает внутренний «квантовый скачок» — преображение души, избавление от зависимостей и обид.</li>
+                <li><strong>Пример апостола Павла (1 Кор. 14:18):</strong> совершивший три великих миссионерских путешествия апостол свидетельствовал, что молится иными языками более всех, черпая в этом силу для служения.</li>
+            </ul>
+        </div>
+
+        <!-- Section 6: Rebirth -->
+        <div class="section" id="rebirth">
+            <h2>🌬️ 6. Рождение свыше и обновление в любом возрасте (Иоанна 3)</h2>
+
+            <div class="bible-quote">
+                «Дух дышит, где хочет, и голос его слышишь, а не знаешь, откуда приходит и куда уходит: так бывает со всяким, рождённым от Духа»
+                <span class="reference">— От Иоанна 3:8</span>
+            </div>
+
+            <p>В беседе с пожилым учителем Израилевым Никодимом Иисус объясняет: духовное рождение и обновление не зависят от биологического возраста. Даже в 80 лет человек, доверяющий Святому Духу и молящийся в Духе, переживает внутреннее перерождение, освобождаясь от душевных ран, разрушительных эмоций и духовной чёрствости.</p>
+        </div>
+
+        <!-- Section 7: Summary & Prayer -->
+        <div class="section" id="practice">
+            <h2>🌟 7. Практические выводы проповеди</h2>
+
+            <ul class="styled-list">
+                <li><strong>Искать Личность Бога, а не Его «функционал»:</strong> начинать утро не с механического списка просьб, а с живого приветствия и открытого сердца перед Господом.</li>
+                <li><strong>Не пренебрегать даром иных языков:</strong> использовать этот инструмент ежедневно для личного назидания, внутреннего роста и глубокого общения с Отцом.</li>
+                <li><strong>Взрослеть умом и сохранять единство:</strong> не оставаться «детьми умом» (1 Кор. 14:20), беречь себя от разрушительных эмоций и поддерживать единство церкви даже на расстоянии.</li>
+            </ul>
+
+            <div class="prayer-box">
+                <h3>🙏 Итоговая молитва собрания</h3>
+                <p>«Отец Небесный, благодарим Тебя за крещение Духом Святым и за чудесный дар иных языков. Прости нас, когда мы искали от Тебя только функционал и относились потребительски. Мы принимаем Твой дар внутрь нашего сердца для назидания себя, преображения нашей личности и глубокого, живого общения с Тобой. Пусть благодать Господа нашего Иисуса Христа, любовь Бога Отца и общение Святого Духа пребудут со всеми нами. Аминь».</p>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+        <div class="cross">✝</div>
+        <p><strong>«Стану молиться духом, стану молиться и умом; буду петь духом, буду петь и умом»</strong></p>
+        <p>— 1 Коринфянам 14:15</p>
+    </div>
+
+</body>
+</html>
